@@ -6,7 +6,7 @@ struct MainTabView: View {
 
     var body: some View {
         TabView {
-            EntriesListView(modelContainer: modelContainer)
+            CoffeeLogView(modelContainer: modelContainer)
                 .tabItem {
                     Label("Log", systemImage: "cup.and.saucer.fill")
                 }
